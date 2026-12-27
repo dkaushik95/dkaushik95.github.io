@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crown Space · A logic puzzle for iPhone and iPad</title>
+  <meta name="description" content="Learn to play Crown Space, a color and logic puzzle for iPhone and iPad. Find help with levels, purchases and saved games.">
+  <meta name="theme-color" content="#faedda">
+  <link rel="canonical" href="https://dkaushik95.github.io/crown-space/">
+  <link rel="icon" href="./favicon.png">
+  <link rel="apple-touch-icon" href="./crown-180.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="./"><img alt="" width="36" height="36" src="./queen.svg">Crown Space</a>
+  <nav aria-label="Main"><a href="./#play">How to play</a><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav>
+</header>
+<main id="main">
+
+<section class="hero wrap">
+  <div class="intro">
+    <h1 class="wordmark" aria-label="Crown Space">CRO<span>W</span>N<small>SPACE</small></h1>
+    <p>A logic puzzle for iPhone and iPad. Place one queen in each row, column and color region. No two queens can touch.</p>
+    <div class="actions"><a class="button" href="#play">How to play <span aria-hidden="true">↓</span></a><a class="sub" href="./support/">Get support <span aria-hidden="true">↗</span></a></div>
+  </div>
+  <div class="demo">
+    <div class="paper">
+      <svg class="stars" viewBox="0 0 500 500" aria-hidden="true">
+        <defs><path id="star" d="M0 -22 Q3 -3 17 0 Q3 3 0 22 Q-3 3 -17 0 Q-3 -3 0 -22" fill="#a3341d"/></defs>
+        <use href="#star" x="25" y="92"/><use href="#star" transform="translate(2 125) scale(.48)"/>
+        <use href="#star" x="480" y="390"/><use href="#star" transform="translate(495 357) scale(.48)"/>
+      </svg>
+      <div class="board"><img width="400" height="400" src="practice.svg" alt="Five by five practice board. Queens are at B1, A3, C4 and E5. Which row and column are still empty?"><img class="answer" alt="" src="queen.svg"></div>
+    </div>
+    <details><summary><span>Reveal the last queen</span><span>Hide the last queen</span></summary><p>Row 2 and column D meet at D2.</p></details>
+  </div>
+</section>
+<section class="guide" id="play">
+  <div class="wrap">
+    <p class="eyebrow">The basics</p><h2>How to play</h2>
+    <div class="steps">
+      <article><span class="tile"><img src="queen.svg" alt=""></span><h3>Place a queen</h3><p>Double-tap a square to place a queen. Double-tap again to remove it. Look for a region with just one square to get started.</p></article>
+      <article><span class="tile" aria-hidden="true">×</span><h3>Rule out squares</h3><p>Tap once to mark an X, or drag to mark several squares. Queens can’t share a row, column or region, or touch at a corner.</p></article>
+      <article><span class="tile" aria-hidden="true">?</span><h3>Find your next move</h3><p>Tap Hint for a deduction. If a mark is blocking the solution, the hint can show you which one to clear.</p></article>
+    </div>
+    <p class="more">Need help with a level or a purchase? <a href="./support/">Visit support →</a></p>
+  </div>
+</section>
+</main>
+<footer class="wrap"><small>© 2026 Dishant Kaushik</small><nav aria-label="Footer"><a href="./support/">Support</a><a href="./privacy/">Privacy policy</a></nav></footer>
+</body>
+</html>
